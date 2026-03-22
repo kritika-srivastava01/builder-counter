@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    margin-top: 100px;
+}
+
+h2 {
+    font-size: 50px;
+    margin: 20px;
+}
+
+/* Generic button style */
+button {
+    padding: 10px 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+/* Increment button */
+#increment-btn {
+    background-color: darkred;
+    color: white;
+}
+
+#increment-btn:hover {
+    background-color: red;
+}
+
+/* Save button */
+#save-btn {
+    background-color: #4CAF50; /* Green *color: white;
+}
+
+#save-btn:hover {
+    background-color: #45a049; /* Darker green */
+    transform: scale(1.05);
+}
+
+/* Vertical stack for buttons */
+#save-el {
+    display: flex;
+    flex-direction: column; /* Vertical stacking */
+    gap: 15px;              /* Spacing between buttons */
+    align-items: center;    /* Center horizontally */
+    margin-top: 20px;
+}
